@@ -1,13 +1,28 @@
-## Hi, I'm Tiffano R S
+<a href="https://tiffanors.in">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Tiffano R S. Closes deals face to face. Builds the machines that find them." width="100%">
+</picture>
+</a>
 
-I study Computing and Data Science, and I build automation, AI and web tools for sales and marketing teams. I work with Python, LLM APIs, n8n and Zapier. Most of my experience is on the GTM side: outbound, CRM pipelines, paid ads and eCommerce, for brands in Tamil Nadu and the UAE. That's why I build tools that sales and marketing people actually use.
+I study Computing & Data Science at **Sai University** and **IIT Madras**, and I've spent three years on the revenue side: marketing, lead gen, in-person sales across Tamil Nadu and the UAE, and now GTM engineering. I build the automation, AI and web tools that sales and marketing teams actually use.
 
-- 🎓 B.Tech, Computing and Data Science, **Sai University** (2027) · BS, Data Science, **IIT Madras** (2028)
-- 💼 Most recently a **GTM Engineer Intern** at Banibros Technology, building outbound prospecting and lead-enrichment workflows
-- 🛒 Built **10+ eCommerce websites** on Shopify and Wix for small businesses
-- 🌐 Portfolio: [tiffanors.in](https://tiffanors.in) · LinkedIn: [tiffano-rs](https://www.linkedin.com/in/tiffano-rs)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="75% of in-person deals closed, 10+ eCommerce stores shipped, 15+ brands advised on growth, 150+ students onboarded." width="100%">
+</picture>
 
----
+### The path
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+  <img src="assets/timeline-light.svg" alt="Career path: Elith Diet 2023, Better Eats 2024, Tricta Technologies 2024, freelance web development from 2024, Mahindra Camper Van 2025, iFix 2025, Banibros Technology 2026 as GTM engineer intern." width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
+  <img src="assets/pipeline-light.svg" alt="How I run outbound: Source with Apollo, Enrich with Clay and Zapier, Sequence with Instantly, Track in HubSpot, Close on a discovery call." width="100%">
+</picture>
 
 ### What I'm building
 
@@ -23,22 +38,17 @@ I study Computing and Data Science, and I build automation, AI and web tools for
 
 More GTM work: [AI Cold Email Personaliser](https://github.com/Tiffanorsgit/ai-cold-email-personaliser) · [Sales Funnel Buildout](https://github.com/Tiffanorsgit/sales-funnel-ecommerce) · [Meta Ads Creative Testing](https://github.com/Tiffanorsgit/meta-ads-creative-testing) · [Marketing Dashboard](https://github.com/Tiffanorsgit/marketing-performance-dashboard) · [Local Business Audit Tool](https://github.com/Tiffanorsgit/local-business-audit) · [GTM Teardown: Indian B2B SaaS](https://github.com/Tiffanorsgit/gtm-teardown-indian-b2b-saas)
 
----
+### Toolkit
 
-### Tools I use
+**Build**  Python · JavaScript · SQL · FastAPI · LLM APIs · RAG · LangChain · Supabase · n8n · Zapier · Make<br>
+**Sell** HubSpot · Salesforce · Apollo · Instantly · Clay · Lemlist<br>
+**Grow** Meta Ads · Google Ads · GA4 · Looker Studio · SEO · Shopify · Wix
 
-- **Languages:** Python · JavaScript · SQL · HTML/CSS · C · Java
-- **Frameworks:** FastAPI · Flask · Streamlit · Pandas · scikit-learn · LangChain
-- **AI and data:** LLM APIs (OpenAI, Claude, Gemini) · RAG · NLP · ChromaDB · Prompt engineering
-- **Automation and CRM:** n8n · Zapier · Make · HubSpot · Apollo · Instantly · Salesforce
-- **Dev tools:** Git · REST APIs · Postman · Supabase · VS Code
-- **Marketing:** Meta Ads · Google Ads · GA4 · Looker Studio · SEO · Email marketing
-- **Web:** Shopify · Wix
+**Certified** IBM AI Developer · Stanford Online, Product Marketing & GTM · Meta Social Media Marketing · University of London, Business & Marketing Strategies · IIT Bombay, Business Management · UCCED Top 900 nationwide
 
-### Certifications
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tiffanorsgit/Tiffanorsgit/output/snake-dark.svg">
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/Tiffanorsgit/Tiffanorsgit/output/snake-light.svg" width="100%">
+</picture>
 
-IBM AI Developer Professional Certificate · Stanford Online, Product Marketing & GTM Strategy · Meta Social Media Marketing · University of London, Business & Marketing Strategies · IIT Bombay, Introduction to Business Management · UCCED, Top 900 nationwide
-
----
-
-📫 Get in touch at [Tiffano.RS@gmail.com](mailto:Tiffano.RS@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/tiffano-rs). I speak English, Tamil and Malayalam.
+[tiffanors.in](https://tiffanors.in) · [LinkedIn](https://www.linkedin.com/in/tiffano-rs) · [Tiffano.RS@gmail.com](mailto:Tiffano.RS@gmail.com) · English · தமிழ் · മലയാളം
